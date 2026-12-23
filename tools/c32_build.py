@@ -6,7 +6,8 @@
 built into dist/:
 
     python3 tools/c32_build.py linux release      (on Linux)
-    python tools/c32_build.py windows release     (on Windows)
+    python tools/c32_build.py windows release
+    python3 tools/c32_build.py macos_legacy release    (on macOS)
 
 The 32-bit Windows and Linux builds are the game's own (ninja windows,
 ninja linux): this runs the game's tools/ci_build.py in the chupathingyce
@@ -36,7 +37,7 @@ the packaging are the game's, and none of it is copied here. What this adds:
   game's own 32-bit build starts only on 64-bit Windows (#17). A build
   that looks for updates is refused on a game commit without the option;
   a -dev build is still built.
-- The Windows build targets Windows 7 SP1: the Windows API target,
+- The Windows build targets Windows Vista SP2: the Windows API target,
   OS version, and application manifest mark that as the minimum supported
   desktop version.
 - The game's dist/chupathingyce-<platform>-<config> folder, moved to this
@@ -75,7 +76,7 @@ WINDOW_REBASE = "--window-rebase"
 PRERELEASE = re.compile(r"-(testing|nightly)\.\d{12}$")
 # Chupathingy32's targets that are the game's own builds: the game's name
 # for each (tools/ci_build.py)
-GAME_BUILDS = {"windows": "windows", "linux": "linux"}
+GAME_BUILDS = {"windows": "windows", "linux": "linux", "macos_legacy": "macos_legacy"}
 ICON = ROOT / "art" / "icon"
 # the game's Windows icon, which its resource script (port/windows/halo.rc)
 # builds into the executable

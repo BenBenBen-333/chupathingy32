@@ -24,7 +24,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-BUILD = re.compile(r"^chupathingyce-(windows|linux)-(release|debug)$")
+BUILD = re.compile(r"^chupathingyce-(windows|linux|macos|macos_legacy)-(release|debug)$")
 # the Linux game, its old name's stub, and the libraries beside them
 EXECUTABLE = {"chupathingy", "halo"}
 
@@ -54,7 +54,8 @@ def main() -> int:
     args.out.mkdir(parents=True, exist_ok=True)
     builds = sorted(path for path in args.builds.rglob("*") if path.is_dir() and BUILD.match(path.name))
     if not builds:
-        print(f"error: no chupathingyce-<windows|linux>-<config> folder in {args.builds}", file=sys.stderr)
+        print(f"error: no chupathingyce-<windows|linux|macos|macos_legacy>-<config> folder in {args.builds}",
+              file=sys.stderr)
         return 1
     names = [build.name for build in builds]
     if len(names) != len(set(names)):

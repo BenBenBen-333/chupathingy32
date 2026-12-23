@@ -20,9 +20,9 @@ to it too.
 
 ## Windows (32-bit)
 
-You need Windows 7 SP1 or later. Keep Windows Update and the Universal C
-Runtime installed. For HTTPS on Windows 7, install KB3140245 and enable
-TLS 1.2 through it or the equivalent Windows Update package.
+You need Windows Vista SP2 or later. Keep Windows Update and the Universal C
+Runtime installed. For HTTPS on Vista and Windows 7, enable TLS 1.2 and
+install the platform updates needed for TLS support.
 
 1. Download `chupathingyce-windows-release.zip` from
    [Releases](https://github.com/ChupathingyCE/chupathingy32/releases).
@@ -57,6 +57,14 @@ OpenGL, sound and X11 libraries. The game's
 [Linux notes](https://github.com/ChupathingyCE/chupathingyce/blob/main/port/linux/README.md)
 list them for Debian, Ubuntu and Arch Linux. On such a system the 64-bit
 build is the better choice anyway.
+
+## Intel macOS (legacy)
+
+The separate `macos_legacy` build targets Intel Macs running macOS 10.13 or
+later. It is not a universal build and does not run on Apple silicon.
+
+The app is built and packaged as `ChupathingyCE.app`. Use the normal macOS
+paths for maps, settings and saves described by the game's macOS documentation.
 
 ## The Steam Link
 

@@ -22,11 +22,20 @@ Build on Windows. You need what the game's
 list: Visual Studio or its Build Tools with the C++ workload (for the 32-bit
 x86 libraries and the Windows SDK), LLVM (clang, lld and llvm-rc), Python 3
 and ninja. MSYS2 with `make` builds the movies' FFmpeg.
-The Windows target declares Windows 7 SP1 as its minimum OS.
+The Windows target declares Windows Vista SP2 as its minimum OS.
 
 ```sh
 python tools/c32_build.py windows release
 ```
+
+An Intel macOS 10.13+ build is a separate legacy target:
+
+```sh
+python tools/c32_build.py macos_legacy release
+```
+
+It uses only the x86_64 architecture and does not change the modern macOS
+target.
 
 The result is `dist/chupathingyce-windows-release`. While the game builds,
 `tools/c32_build.py` swaps the game's icon for Chupathingy32's and puts the
