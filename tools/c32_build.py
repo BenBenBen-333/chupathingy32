@@ -36,7 +36,7 @@ the packaging are the game's, and none of it is copied here. What this adds:
   game's own 32-bit build starts only on 64-bit Windows (#17). A build
   that looks for updates is refused on a game commit without the option;
   a -dev build is still built.
-- The Windows build targets Windows 7 SP1: the Windows API target,
+- The Windows build targets Windows Vista SP2: the Windows API target,
   OS version, and application manifest mark that as the minimum supported
   desktop version.
 - The game's dist/chupathingyce-<platform>-<config> folder, moved to this

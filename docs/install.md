@@ -20,9 +20,9 @@ to it too.
 
 ## Windows (32-bit)
 
-You need Windows 7 SP1 or later. Keep Windows Update and the Universal C
-Runtime installed. For HTTPS on Windows 7, install KB3140245 and enable
-TLS 1.2 through it or the equivalent Windows Update package.
+You need Windows Vista SP2 or later. Keep Windows Update and the Universal C
+Runtime installed. For HTTPS on Vista and Windows 7, enable TLS 1.2 and
+install the platform updates needed for TLS support.
 
 1. Download `chupathingyce-windows-release.zip` from
    [Releases](https://github.com/ChupathingyCE/chupathingy32/releases).
